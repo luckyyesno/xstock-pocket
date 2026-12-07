@@ -1,0 +1,1 @@
+{"description":"Consumer-friendly mobile web app showing the live price gap between tokenized stocks (xStocks on Solana) and their underlying Wall Street stocks, in plain language.","engines":{"node":">=22"},"license":"MIT","main":"server.js","name":"xstock-pocket","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
